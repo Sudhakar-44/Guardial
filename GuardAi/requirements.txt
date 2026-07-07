@@ -1,0 +1,11 @@
+fastapi==0.110.0
+uvicorn==0.28.0
+pydantic==2.6.4
+langgraph==0.0.26
+langchain-core==0.1.30
+langchain-google-genai==1.0.1
+numpy==1.26.4
+opencv-python-headless==4.9.0.80
+ultralytics==8.1.27
+python-multipart==0.0.9
+requests==2.31.0

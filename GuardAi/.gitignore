@@ -1,0 +1,14 @@
+# Ignore all Python virtual environments
+venv/
+**/venv/
+.env
+**/__pycache__/
+**/*.pyc
+backend/*.pt
+
+# Ignore all Node/React Native modules and builds
+node_modules/
+**/node_modules/
+frontend/android/app/build/
+frontend/android/.gradle/
+frontend/ios/Pods/
